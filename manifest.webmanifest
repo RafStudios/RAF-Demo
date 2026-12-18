@@ -1,0 +1,50 @@
+{
+  "id": "/RAF-Demo/",
+  "name": "Raf — Kişisel Okuma Atlası",
+  "short_name": "Raf",
+  "description": "100 kitap ve 30 tarihî figür. Kişisel okuma atlasın.",
+  "lang": "tr",
+  "start_url": "/RAF-Demo/",
+  "scope": "/RAF-Demo/",
+  "display": "standalone",
+  "background_color": "#f6f4ee",
+  "theme_color": "#193e30",
+  "orientation": "any",
+  "categories": [
+    "books",
+    "education",
+    "lifestyle"
+  ],
+  "icons": [
+    {
+      "src": "/RAF-Demo/assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/RAF-Demo/assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/RAF-Demo/assets/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Kişisel rafım",
+      "url": "/RAF-Demo/#liste"
+    },
+    {
+      "name": "Not defterim",
+      "url": "/RAF-Demo/#defter"
+    },
+    {
+      "name": "Son Sayfa",
+      "url": "/RAF-Demo/son-sayfa/"
+    }
+  ]
+}

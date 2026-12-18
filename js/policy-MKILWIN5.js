@@ -1,0 +1,1 @@
+import{a as n}from"./chunks/chunk-3RUX4NYE.js";import{l as t}from"./chunks/chunk-IVGXSU23.js";import"./chunks/chunk-IHRIUEAN.js";Promise.all([t("/RAF-Demo/data/translations.json"),t("/RAF-Demo/data/taxonomy.json")]).then(([o,a])=>{let e=n(o,{countries:a.countries});document.getElementById("page-language").innerHTML=e.selector(),e.apply()}).catch(()=>{});
